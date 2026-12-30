@@ -28,9 +28,9 @@ Home services marketplace with separate customer and partner apps for Android an
 
 <code>02</code>
 
-### CAPE v2
+### Multi-Agent AI System
 
-A ten-agent AI system for automated options trading, with an offline LLM reviewer.
+Ten AI agents working together, with an offline LLM reviewer.
 
 <sub>Python / AI agents</sub>
 
@@ -41,9 +41,9 @@ A ten-agent AI system for automated options trading, with an offline LLM reviewe
 
 <code>03</code>
 
-### Scout / Pip
+### AI Knowledge Assistant
 
-AI library assistant for a school, with accessibility and engagement features.
+An AI assistant with accessibility and engagement features.
 
 <sub>AI assistant / Ed-tech</sub>
 
